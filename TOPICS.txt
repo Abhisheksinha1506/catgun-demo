@@ -1,0 +1,5 @@
+shmup
+run-and-gun
+side-scroller
+animals
+fan-remake

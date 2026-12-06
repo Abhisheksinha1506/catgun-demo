@@ -1,0 +1,1 @@
+Catgun is an animal-themed shooter fan tribute rebuilt from a lone CloneCD cue sheet and audit docs. Play a cat with a pellet gun across Kitchen, Pantry and Cellar, fighting mice, roaches, rats and a boss.
