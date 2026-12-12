@@ -2,7 +2,6 @@ animals
 run-and-gun
 shmup
 side-scroller
-fan-game
 browser-game
 html5-canvas
 javascript

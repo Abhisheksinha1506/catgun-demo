@@ -75,7 +75,7 @@ const RENDER = (() => {
     ctx.fillStyle = '#ffb300'; ctx.font = 'bold 48px monospace';
     ctx.fillText('PANTRY PELLET CAT', VW / 2, VH / 2 - 70);
     ctx.fillStyle = '#90a4ae'; ctx.font = '16px monospace';
-    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 44);
+    ctx.fillText('Nine lives. One pellet gun.', VW / 2, VH / 2 - 44);
     ctx.fillStyle = '#ccc'; ctx.font = '15px monospace';
     ctx.fillText('ARROWS/WASD move · UP jump · J/SPACE shoot', VW / 2, VH / 2);
     ctx.fillText('clear vermin across Kitchen, Pantry & Cellar', VW / 2, VH / 2 + 26);

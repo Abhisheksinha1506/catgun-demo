@@ -1,4 +1,4 @@
-# Build plan — Pantry Pellet Cat tribute
+# Build plan — Pantry Pellet Cat
 
 ## Notes
 - Docs: "animal-themed shooter" suggested by title; nothing else verified.
