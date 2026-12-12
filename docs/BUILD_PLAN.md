@@ -1,8 +1,6 @@
-# Build plan — Catgun tribute
+# Build plan — Pantry Pellet Cat tribute
 
-## Evidence
-- Only `CATGUN_DEMO.cue` (CloneCD cue sheet) + old-games.nfo survive; the
-  .img/.sub/.ccd disc image itself is absent.
+## Notes
 - Docs: "animal-themed shooter" suggested by title; nothing else verified.
 
 ## Design (reconstruction)

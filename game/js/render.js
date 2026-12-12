@@ -1,5 +1,4 @@
 'use strict';
-// Catgun tribute — canvas renderer (side-view run-and-gun).
 const RENDER = (() => {
   const VW = 960, VH = 540, GY = () => VH - 90;
   function draw(ctx, s) {
@@ -74,9 +73,9 @@ const RENDER = (() => {
     ctx.fillStyle = '#101820'; ctx.fillRect(0, 0, VW, VH);
     ctx.textAlign = 'center';
     ctx.fillStyle = '#ffb300'; ctx.font = 'bold 48px monospace';
-    ctx.fillText('CATGUN', VW / 2, VH / 2 - 70);
+    ctx.fillText('PANTRY PELLET CAT', VW / 2, VH / 2 - 70);
     ctx.fillStyle = '#90a4ae'; ctx.font = '16px monospace';
-    ctx.fillText('demo disc tribute — only CATGUN_DEMO.cue survives', VW / 2, VH / 2 - 44);
+    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 44);
     ctx.fillStyle = '#ccc'; ctx.font = '15px monospace';
     ctx.fillText('ARROWS/WASD move · UP jump · J/SPACE shoot', VW / 2, VH / 2);
     ctx.fillText('clear vermin across Kitchen, Pantry & Cellar', VW / 2, VH / 2 + 26);

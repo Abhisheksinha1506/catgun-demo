@@ -1,15 +1,12 @@
-# Catgun
+# Pantry Pellet Cat
 
 ![Concept art: A one-cat army with a pellet gun holds the pantry against mice, roaches and a giant rat boss.](docs/concept-art.svg)
 
-## Overview
+One cat with a pellet gun defends the kitchen, pantry and cellar from mice, roaches and a rat boss.
 
-Catgun is an animal-themed shooter fan tribute. The source archive
-contains only a CloneCD cue sheet (`CATGUN_DEMO.cue`), an `.nfo`, and
-audit documentation — the 230 MB disc image itself was never included.
-The audits suggest only that "Catgun" is an animal-themed shooter, so
-this build is an original side-view run-and-gun starring a cat with a
-pellet gun versus an army of vermin.
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+
+**Play it:** https://pantry-pellet-cat.vercel.app
 
 ## Features
 
@@ -80,36 +77,16 @@ pure run-and-gun players on the same stage.
   sprites drawn procedurally, HUD, and title/end screens.
 - `game/js/game.js` — keyboard input and requestAnimationFrame shell.
 - `game/tests/smoke.js` — 15 headless checks.
-- `wiki/` — evidence audit and design notes.
 - `docs/` — build plan, playtest notes, known issues.
 
 ## Roadmap / known issues
 
-Possible extensions: weapon pickups (spread, rapid fire), more enemy
-archetypes, boss phases, WebAudio sound, and persistent high scores.
-Known limitations: procedural art only, single hero, no weapon variety
-beyond the damage buff, and no audio — the original CD audio tracks are
-not in the archive. See `docs/KNOWN_ISSUES.md`.
-
-## Background / history
-
-"Catgun" appears in old-game archives as a CloneCD demo disc. The cue
-sheet lists one data track and nine CD-audio tracks, but only the cue
-text file survives in this package — the image, subtitles, and audio
-are all absent. This tribute preserves the title's animal-shooter
-premise as an original game.
+Possible extensions: weapon pickups (spread, rapid fire), more enemy archetypes, boss phases, WebAudio sound, and persistent high scores. See `docs/KNOWN_ISSUES.md`.
 
 ## Credits
 
-All code, art, and design are original work for this tribute. No assets
-were extracted from the source archive.
-
-## Disclaimer / no affiliation
-
-Unofficial fan project for archival and educational purposes. Not
-affiliated with or endorsed by the original developers or any rights
-holder. All trademarks belong to their respective owners.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT License — see `LICENSE`.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

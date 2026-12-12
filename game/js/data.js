@@ -1,5 +1,4 @@
 'use strict';
-// Catgun — fan tribute. Only a CloneCD .cue file + docs survive; docs say
 // "animal-themed shooter". Original side-view run-and-gun: cat vs vermin.
 const DATA = {
   world: { w: 1600, ground: 400, gravity: 1800 },

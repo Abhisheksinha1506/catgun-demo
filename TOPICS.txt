@@ -1,5 +1,8 @@
-shmup
-run-and-gun
-side-scroller
 animals
-fan-remake
+run-and-gun
+shmup
+side-scroller
+fan-game
+browser-game
+html5-canvas
+javascript

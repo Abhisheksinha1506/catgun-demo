@@ -1,5 +1,4 @@
 'use strict';
-// Catgun tribute — sim core. Side-view run-and-gun.
 const SIM = (() => {
   function create() {
     return { phase: 'title', level: 0, wave: 0, score: 0, time: 0,
