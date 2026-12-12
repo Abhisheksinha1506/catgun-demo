@@ -1,5 +1,7 @@
 # Catgun
 
+![Concept art: A one-cat army with a pellet gun holds the pantry against mice, roaches and a giant rat boss.](docs/concept-art.svg)
+
 ## Overview
 
 Catgun is an animal-themed shooter fan tribute. The source archive
